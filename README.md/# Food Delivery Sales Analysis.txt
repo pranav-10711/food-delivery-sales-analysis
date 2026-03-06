@@ -1,0 +1,24 @@
+# Food Delivery Sales Analysis
+
+## Project Overview
+This project analyzes food delivery order data using SQL and Python to understand revenue trends and restaurant performance.
+
+## Tools Used
+- SQL
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+## Dataset Columns
+- order_id
+- order_date
+- city
+- restaurant_name
+- order_value
+- discount
+
+## Key Insights
+- Pizza Hub generates the highest revenue
+- Delhi contributes the highest sales
+- Revenue increases from January to March

@@ -1,0 +1,11 @@
+# Project Insights
+
+1. Pizza Hub is the top-performing restaurant in terms of revenue.
+
+2. Delhi generates the highest total revenue among the cities.
+
+3. Revenue shows a growth trend from January to March.
+
+4. Most order values fall between ₹500 and ₹700.
+
+5. Discounts reduce revenue significantly in some orders.
